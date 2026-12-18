@@ -123,6 +123,8 @@ sudo zonal python3 zonal_app.py --video splite_out/test_02.mp4 --can-enable --ca
 
 [텔레칩스 개인 프로젝트](https://github.com/Fabless-Academy/FI-05-11_LYM-TC-PRJ-CORE)
 
+[넥스트칩 팀 프로젝트(Dashboard Part)](https://github.com/Fabless-Academy/FI-05-T03-Project)
+
 ## Location
 ### PIXELPLUS
 
