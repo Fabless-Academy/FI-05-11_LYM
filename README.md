@@ -125,7 +125,7 @@ sudo zonal python3 zonal_app.py --video splite_out/test_02.mp4 --can-enable --ca
 
 [넥스트칩 팀 프로젝트(Dashboard Part)](https://github.com/Fabless-Academy/FI-05-T03-Project)
 
-**첨부 폴더 참고**
+**추가 업데이트(첨부 폴더 참고)**
 
 기존 팀 프로젝트에 사용된 대시보드에 지평선 및 도로 ROI 갱신기능, 최소 RPM 수치를 0으로 조정, 위협감지 시스템 추가
 최좌측/좌측/중앙/우측/최우측 기준으로 영역을 나눈 후, 중앙에 가까워 질 시 경고문구 변경 UI 업데이트
